@@ -1,0 +1,160 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #fff;
+    display: flex;
+    gap: 20px;
+    max-width: 1000px;
+    height: 90vh;
+    flex-wrap: wrap;
+}
+
+.form-section {
+    background: #fff;
+    padding: 20px;
+    flex: 1 1 350px;
+    overflow-y: auto;
+    min-width: 300px;
+    max-height: 90vh;
+}
+
+.preview-section {
+    background: #fff;
+    padding: 20px;
+    flex: 1 1 250px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    min-width: 250px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin: 10px 0 5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+label img.tick {
+    width: 16px;
+    height: 16px;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 60px;
+}
+
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #007bff;
+}
+
+.image-upload {
+    border: 2px dashed #ccc;
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 15px;
+    background-color: #fafafa;
+    border-radius: 6px;
+    color: #777;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.image-upload:hover {
+    border-color: #007bff;
+    background-color: #f0f8ff;
+    color: #007bff;
+}
+
+.product-card {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+    width: 250px;
+}
+
+.product-card img {
+    width: 100%;
+}
+
+.product-card-content {
+    padding: 10px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    flex: 1 1 120px;
+    min-width: 100px;
+    text-align: center;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+    .container {
+        height: auto;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .form-section, .preview-section {
+        flex: 1 1 100%;
+        max-height: none;
+        min-width: auto;
+        padding: 15px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .form-footer {
+        justify-content: center;
+    }
+
+    button {
+        flex: 1 1 45%;
+    }
+}

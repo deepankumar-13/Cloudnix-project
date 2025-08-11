@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Type, Category & Sub-category</title>
+  <link rel="stylesheet" href="style2.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <div class="form-section">
+    <h2>Lets add a type, Category and<br>Sub-category</h2>
+    
+    <label>Add a product type</label>
+    <input type="text" placeholder="eg - books">
+
+    <label>Add a category (optional)</label>
+    <input type="text" placeholder="eg - Academic book">
+
+    <label>Add a sub-category (optional)</label>
+    <input type="text" placeholder="eg - medical book">
+
+    <div class="button-row">
+      <button class="btn btn-back">Back</button>
+      <button class="btn btn-next">Next</button>
+    </div>
+  </div>
+  <div class="diagram-section">
+    <div class="flow">
+      <div class="box blue-box">Product type</div>
+      <div class="arrow-down"></div>
+      <div class="box yellow-box">Category</div>
+      <div class="arrow-down arrow-shift"></div>
+      <div class="side-flow">
+        <div class="box yellow-box">Sub-Category</div>
+        <div class="arrow-right"></div>
+        <div class="box purple-box">Product</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+
+$(document).ready(function () {
+  $(".btn-apply").click(function () {
+    $(".theme-card").removeClass("selected");
+    $(".btn-apply").html("Apply");
+    $(this).closest(".theme-card").addClass("selected");
+    $(this).html("&#10004;");
+  });
+  $(".btn-back").on("click", function () {
+    window.history.back();
+  });
+  $(".btn-next").on("click", function () {
+    window.location.href = "page3.html";
+  });
+});
+</script>
+
+</body>
+</html>

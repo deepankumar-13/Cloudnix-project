@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h2>Lets add your first product</h2>
+            <h3>Basic Details</h3>
+            
+            <label>Product name <img src="tick-icon.png" class="tick" alt="tick"></label>
+            <input type="text" placeholder="eg - anatomy book">
+
+            <label>Product Description</label>
+            <textarea placeholder="Input text"></textarea>
+
+            <label>Add Image(s)</label>
+            <div class="image-upload">
+                <img src="upload-icon.png" alt="Upload" style="width:40px;height:40px;display:block;margin:0 auto 10px;">
+                Click or drag file to upload
+            </div>
+
+            <label><input type="checkbox" checked> this product has an SKU code</label>
+            <input type="text" placeholder="eg - PRODO001">
+
+            <label><input type="checkbox"> this product has an HSN/SAC code</label>
+
+            <h3>Pricing Details</h3>
+            <label><input type="checkbox" checked> price inclusive of GST</label>
+
+            <input type="text" placeholder="Net price">
+            <input type="text" placeholder="List price">
+            <input type="text" placeholder="Discount percentage">
+            <input type="text" placeholder="GST rate">
+            <input type="text" placeholder="Shipping charges (if any)">
+            <input type="text" placeholder="Stock level">
+
+            <div class="form-footer">
+                <button>Back</button>
+                <button>Next</button>
+            </div>
+        </div>
+
+        <div class="preview-section">
+            <div class="product-card">
+                <img src="images/images.jsp" alt="Product Image">
+                <div class="product-card-content">
+                    <h4>Product title</h4>
+                    <p>Esse minim eiusmod amet et incididunt magna consectetur laborum. Ipsum et cillum do exercitation nostrud nostrud ex.</p>
+                    <p class="price">RS-100 RS 90</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
